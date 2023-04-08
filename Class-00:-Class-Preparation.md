@@ -24,9 +24,13 @@ Please establish communication channel.
 
 # To do before next class
 Conduct 2 scrum team ritual before the next class  
+
 Scrum meeting organizer: Scrum master 
+
 Report: Product manager (with the help from others)
+
 1st scrum meeting: Distribute the work needed to complete the report required before class 01.
+
 2nd scrum meeting: Making sure the report is done before the class. 
 
 

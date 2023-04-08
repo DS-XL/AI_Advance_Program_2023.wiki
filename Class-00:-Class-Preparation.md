@@ -22,9 +22,12 @@ Please introduce yourselves to each other. Highlight your background and the pot
 [Student Information Sheet](https://docs.google.com/spreadsheets/d/1wPM8R8xvPm6TJo8hi6RNTSCyE3p01nFdOiNtbf3awyE/edit?usp=sharing)
 Please establish communication channel. 
 
-# Homework
-Conduct a scrum team ritual before the next class, in preparation of  
-Organizer: Scrum master
+# To do before next class
+Conduct 2 scrum team ritual before the next class  
+Scrum meeting organizer: Scrum master 
+Report: Product manager (with the help from others)
+1st scrum meeting: Distribute the work needed to complete the report required before class 01.
+2nd scrum meeting: Making sure the report is done before the class. 
 
 
 

@@ -13,6 +13,7 @@ Head TA will collect your resumes during the class and share with the instructor
 
 ![image](https://user-images.githubusercontent.com/66924446/92333555-05943080-f04c-11ea-92d1-9b925678ce49.png)
 
+[Agile doc](https://drive.google.com/file/d/1yr81B03JjYgQDrMtPVa_rSUHgQgKQciO/view?usp=share_link)
 
 # Self Introduction (30 mins)
 

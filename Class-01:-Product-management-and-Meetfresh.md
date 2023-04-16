@@ -65,8 +65,7 @@ Review of the business understanding - 1.5 hours, review 6 groups
 ## Resources
 
 ### Product management 
-![image](https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png)
-<img src="https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png" width="200" height="400" />
+<img src="https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png" width="400" />
 
 ### Product management 
 

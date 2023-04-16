@@ -96,6 +96,13 @@ By fulfilling these responsibilities, a product manager ensures that the product
 
 <img src="https://user-images.githubusercontent.com/66924446/232291579-222b4f54-6117-4b48-be99-83eee0291e99.png" width="800" />
 
+<img src="https://user-images.githubusercontent.com/66924446/232294199-13c64182-4585-4f2b-bcd8-7f8f872791b0.png" width="800" />
+
+<img src="https://user-images.githubusercontent.com/66924446/232294457-6d2d36f4-6edd-42f0-afd0-3c2ac84f4387.png" width="800" />
+
+<img src="https://user-images.githubusercontent.com/66924446/232294703-b74a74ad-8890-4d4f-ad5a-c8b1b09e1ca0.png" width="800" />
+
+
 The drivers of the delivery of the below milestones:  
 1. (PdM + Researcher) Product problem statement 
 1. (PdM + Designer) Product solution design
@@ -107,13 +114,6 @@ The drivers of the delivery of the below milestones:
 1. (PjM) Github documentation
 1. (PjM) Final review and retrospective (preparation for job interview)
 
-<img src="https://user-images.githubusercontent.com/66924446/232294199-13c64182-4585-4f2b-bcd8-7f8f872791b0.png" width="800" />
-
-<img src="https://user-images.githubusercontent.com/66924446/232294457-6d2d36f4-6edd-42f0-afd0-3c2ac84f4387.png" width="800" />
-
-<img src="https://user-images.githubusercontent.com/66924446/232294703-b74a74ad-8890-4d4f-ad5a-c8b1b09e1ca0.png" width="800" />
-
-<img src="https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png" width="800" />
 
 <img src="" width="800" />
 

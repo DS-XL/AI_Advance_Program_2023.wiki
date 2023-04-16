@@ -65,6 +65,33 @@ Review of the business understanding - 1.5 hours, review 6 groups
 ## Resources
 
 ### Product management 
+
+A product manager plays a crucial role in the development and success of a product. Their major responsibilities can be summarized as follows:
+
+```
+1. Defining product vision and strategy: Product managers are responsible for setting the vision and strategic direction for the product, including identifying target markets, understanding customer needs, and aligning the product with the company's overall business goals.
+
+1. Developing a product roadmap: They create and maintain a product roadmap that outlines the development, features, and timeline for the product. This document is used to guide the product team and stakeholders on the product's strategic direction.
+
+1. Prioritizing features and requirements: Product managers work closely with stakeholders, customers, and the product team to prioritize features and requirements based on their value, impact, and feasibility.
+
+1. Managing the product backlog: They are responsible for managing the product backlog, which includes organizing and prioritizing user stories, features, and bug fixes to be developed by the engineering team.
+
+1. Collaborating with cross-functional teams: Product managers work closely with teams such as engineering, design, marketing, and sales to ensure that the product development process runs smoothly and that the product meets the needs of the users and the business.
+
+1. Defining product success metrics: They establish key performance indicators (KPIs) to measure the success of the product and monitor its performance over time.
+
+1. Overseeing product development: Product managers oversee the development process, ensuring that the product is delivered on time and within budget, while meeting the defined requirements and quality standards.
+
+1. Launching and marketing the product: They work with marketing and sales teams to develop and execute the go-to-market strategy, which includes product positioning, pricing, and promotion.
+
+1. Gathering and incorporating user feedback: Product managers continually gather feedback from customers, users, and stakeholders to improve the product and adapt it to changing market conditions.
+
+1. Managing the product lifecycle: They are responsible for managing the entire lifecycle of a product, from inception to end-of-life, including product updates, enhancements, and sunsetting when necessary.
+```
+By fulfilling these responsibilities, a product manager ensures that the product aligns with the company's goals and meets the needs of its customers, ultimately contributing to the product's success.
+
+ 
 <img src="https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png" width="400" />
 
 ### Product management 

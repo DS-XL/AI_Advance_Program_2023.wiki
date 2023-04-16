@@ -1,10 +1,7 @@
-# Introduction to Product management
-
-# Meetfresh project introduction
-
-[Class video - Watch it before the class](https://youtu.be/6H3mnJMQyrE)
+# Do these before class
 
 ## Get to know the business
+[Class video - Watch it before the class](https://youtu.be/6H3mnJMQyrE)
 
 ### General information about Meetfresh
 
@@ -38,7 +35,7 @@
 
 ### Explore more to get to know the business better
 
-# Homework before the class
+## Homework before the class
 
 Please write a report with the below contents
 
@@ -158,7 +155,7 @@ The drivers of the delivery of the below milestones:
 
 <img src="" width="800" />
 
-### Product management 
+### Additional resources 
 
 [0:00](https://www.youtube.com/watch?v=lF70OuNWdrM&t=0s) PRODUCT MANAGEMENT FUNDAMENTALS
 
@@ -246,3 +243,5 @@ The drivers of the delivery of the below milestones:
 
 [2:05:48](https://www.youtube.com/watch?v=lF70OuNWdrM&t=7548s) wrap up
 
+# Homework
+See class 03 "Do these before class"

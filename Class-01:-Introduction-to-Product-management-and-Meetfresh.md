@@ -53,7 +53,7 @@ What can be recommended: After understanding the business, what do you think can
 How do you plan to find out? How to validate your idea? We will introduce the need-finding process in the following classes. 
 
 
-Please upload your report to [this folder](https://drive.google.com/drive/folders/1Z2AqCQ9GkMPdPmBqBeMA17PnfdisKGpt?usp=share_link) and create a pull request. Name it with your group number. 
+Please upload your report to [this folder](https://drive.google.com/drive/folders/1Z2AqCQ9GkMPdPmBqBeMA17PnfdisKGpt?usp=share_link). Name your report with your group number. 
 
 # Class contents
 

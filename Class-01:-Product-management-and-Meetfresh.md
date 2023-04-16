@@ -68,7 +68,7 @@ Review of the business understanding - 1.5 hours, review 6 groups
 
 A product manager plays a crucial role in the development and success of a product. Their major responsibilities can be summarized as follows:
 
-```
+
 1. Defining product vision and strategy: Product managers are responsible for setting the vision and strategic direction for the product, including identifying target markets, understanding customer needs, and aligning the product with the company's overall business goals.
 
 1. Developing a product roadmap: They create and maintain a product roadmap that outlines the development, features, and timeline for the product. This document is used to guide the product team and stakeholders on the product's strategic direction.
@@ -88,7 +88,8 @@ A product manager plays a crucial role in the development and success of a produ
 1. Gathering and incorporating user feedback: Product managers continually gather feedback from customers, users, and stakeholders to improve the product and adapt it to changing market conditions.
 
 1. Managing the product lifecycle: They are responsible for managing the entire lifecycle of a product, from inception to end-of-life, including product updates, enhancements, and sunsetting when necessary.
-```
+
+
 By fulfilling these responsibilities, a product manager ensures that the product aligns with the company's goals and meets the needs of its customers, ultimately contributing to the product's success.
 
  

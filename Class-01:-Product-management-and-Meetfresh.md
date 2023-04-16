@@ -92,6 +92,14 @@ A product manager plays a crucial role in the development and success of a produ
 
 By fulfilling these responsibilities, a product manager ensures that the product aligns with the company's goals and meets the needs of its customers, ultimately contributing to the product's success.
 
+<img src="https://user-images.githubusercontent.com/66924446/232291579-222b4f54-6117-4b48-be99-83eee0291e99.png" width="400" />
+
+<img src="" width="400" />
+
+<img src="" width="400" />
+
+<img src="" width="400" />
+
  
 <img src="https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png" width="400" />
 

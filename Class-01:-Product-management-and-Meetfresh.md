@@ -60,13 +60,42 @@ How do you plan to find out? How to validate your idea? We will introduce the ne
 
 ## Agenda 
 Introduction to product management - 20 mins lecture, 10 mins discussion
+
 Review of the business understanding - 1.5 hours, review 6 groups
 
 ## Resources
 
 ### Product management 
 
-#### What is the major responsibilities of a product manager?
+#### What is product management？
+Product management is the process of guiding a product from its conception through its development, launch, and ongoing improvement, with the goal of maximizing its value to customers and the business. It involves a range of activities and responsibilities that are carried out by product managers and cross-functional teams, including product strategy, planning, prioritization, development, marketing, and lifecycle management.
+
+Key aspects of product management include:
+
+1. **Product Strategy**: Defining the product vision, objectives, and overall direction, ensuring alignment with the company's business goals and the needs of the target market.
+
+2. **Product Planning**: Developing a product roadmap that outlines the planned development, features, and timeline for the product. This includes gathering and analyzing market research, customer feedback, and competitive analysis to inform the product plan.
+
+3. **Feature Prioritization**: Determining which features and improvements to prioritize based on factors such as customer needs, business value, and technical feasibility. This involves working closely with stakeholders and the product team to balance competing demands and make informed decisions.
+
+4. **Product Development**: Overseeing the design, development, and testing of the product, ensuring it meets the defined requirements and quality standards. Product managers collaborate with cross-functional teams, such as engineering, design, and quality assurance, throughout the development process.
+
+5. **Go-to-Market Strategy**: Planning and executing the product launch, including product positioning, pricing, and promotion. Product managers work with marketing and sales teams to ensure a successful product introduction and ongoing marketing efforts.
+
+6. **Performance Measurement**: Defining and tracking key performance indicators (KPIs) to evaluate the product's success and identify opportunities for improvement.
+
+7. **User Feedback and Iteration**: Continuously gathering and incorporating feedback from customers, users, and stakeholders to refine the product and adapt it to changing market conditions.
+
+8. **Product Lifecycle Management**: Managing the entire lifecycle of a product, from inception to end-of-life, including product updates, enhancements, and sunsetting when necessary.
+
+Product management is critical to the success of a product, as it ensures that the product is developed and maintained in a way that meets the needs of customers, aligns with the company's goals, and delivers value to the business. The product manager serves as the central hub for these activities, coordinating efforts across different teams and driving the product toward its strategic objectives.
+
+
+#### What is a product manager?
+
+A product manager is a professional responsible for guiding the development, launch, and ongoing improvement of a product or a set of products within an organization. They act as the central hub, collaborating with cross-functional teams such as engineering, design, marketing, sales, and customer support to ensure that the product aligns with the company's goals, meets customer needs, and achieves market success.
+
+#### What are the major responsibilities of a product manager?
 
 A product manager plays a crucial role in the development and success of a product. Their major responsibilities can be summarized as follows:
 

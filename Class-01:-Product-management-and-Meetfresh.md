@@ -56,7 +56,17 @@ What can be recommended: After understanding the business, what do you think can
 How do you plan to find out? How to validate your idea? We will introduce the need-finding process in the following classes. 
 
 
+# Class contents
+
+## Agenda 
+Introduction to product management - 20 mins lecture, 10 mins discussion
+Review of the business understanding - 1.5 hours, review 6 groups
+
 ## Resources
+
+### Product management 
+![image](https://user-images.githubusercontent.com/66924446/232290235-46b5d17e-53f8-4d82-8044-b2b9d800d2cd.png)
+
 
 ### Product management 
 

@@ -244,4 +244,4 @@ The drivers of the delivery of the below milestones:
 [2:05:48](https://www.youtube.com/watch?v=lF70OuNWdrM&t=7548s) wrap up
 
 # Homework
-See class 03 "Do these before class"
+See class 02 "Do these before class"

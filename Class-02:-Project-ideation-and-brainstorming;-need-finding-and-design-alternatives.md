@@ -16,7 +16,7 @@ Write a report to explain 3 of the below need-finding methods mentioned in the v
 1. Post-event protocol 
 
 
-Please upload your report to [this folder](https://drive.google.com/drive/folders/1IqQBxVnaY9ssh7agk6srV2qBRKRpzhde?usp=share_link). Name your report with your group number. 
+Please upload your report to **Class 02/Report 1** folder. Name your report with your group number. 
 
 
 # Class Contents
@@ -32,7 +32,7 @@ The next class is to discuss your report on the below need-finding activity. Ple
     - [How to do a research interview. ](https://www.youtube.com/watch?v=9t-_hYjAKww)
     - [How To Conduct User Interviews Like A Pro (UX Design). ](https://www.youtube.com/watch?v=5tVbFfGDQCk)
 
-1. Please upload your report to [this folder](https://drive.google.com/drive/folders/16__mJs_JMKWkSEHpFCLYIiOP8VZCr-iS?usp=share_link). Name your report with your group number. 
+1. Please upload your report to **Class 02/Report 2** folder. Name your report with your group number. 
 
 
 

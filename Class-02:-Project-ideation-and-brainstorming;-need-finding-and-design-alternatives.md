@@ -24,7 +24,7 @@ Discuss the reports from each group.
 
 # Homework:
 The next class is to discuss your report on the below need-finding activity. Please be ready with your report. 
-1. Please divide within your group on how to conduct the need-finding. (You should finish watching the materials and have a scrum planning meeting on Monday.)
+1. Please divide and conquer within your group on how to conduct the need-finding. (You should finish watching the materials and have a scrum planning meeting on Monday.)
 1. Form a plan. Before any need-finding activity, it is important to form a plan first. It is not only important for the finding process itself but also helps avoid bias. [An example of need-finding planning report - need-finding planning. ](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-planning-6ee79b5d7079?sk=3ac080f7c44752d6a8b0e15b6c4e3fd5)
 1. Conduct the need-finding. Please make sure to include 3 types of need-finding activities. You need to conduct user interviews. The rest 2 types of need-finding can be chosen freely. 
         

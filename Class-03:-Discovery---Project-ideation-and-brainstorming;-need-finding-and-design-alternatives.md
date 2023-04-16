@@ -1,10 +1,10 @@
-# Discovery: Project ideation and brainstorming; need finding and design alternatives
-
-## Do before class
+# Do these before class
 Watch the below video: [Introduction to need-finding video](https://youtu.be/QS3vX__2dYw)
 
 ### Foundational materials:
 Study [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.
+Watch the below part of the HCI class:
+![image](https://user-images.githubusercontent.com/66924446/158042484-2c12e13a-6688-4dd8-a99e-2b85acfdb2ab.png)
 
 Write a report to explain 3 of the below need-finding methods mentioned in the video. Do your own research online. 1 page for each method. You will be using these methods to complete the homework for this class. 
 1. Naturalistic observation
@@ -15,10 +15,10 @@ Write a report to explain 3 of the below need-finding methods mentioned in the v
 1. Think aloud
 1. Post-event protocol 
 
-## Class Contents
+# Class Contents
 Discuss the reports from each group. 
 
-## Homework:
+# Homework:
 The first half of the next class is to discuss your report on the need-finding activity. Please be ready with your report. 
 1. Watch the below part of the HCI class:
 ![image](https://user-images.githubusercontent.com/66924446/158042484-2c12e13a-6688-4dd8-a99e-2b85acfdb2ab.png)

@@ -4,9 +4,9 @@ Welcome to the AI_Advance_Program_2023 wiki!
 | Meeting number | Class number         | Date | Content                                                                                      | Speaker           | Notes                                 |
 | -------------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- | ----------------- | ------------------------------------- |
 | 0              | 0                    | 4/9  | Self introduction. Intro to agile. Sign up for groups and define roles and responsibilities. | Hunter            |                                       |
-| 1              | 1                    |      | Introduction to Product management and Meetfresh                                             | Tara              | Class 01 Report 1 Due                 |
-| 2              | 2                    |      | Project ideation and brainstorming; need finding and design alternatives                     | Tara              | Class 02 Report 1 Due                 |
-| 3              | Technical discussion |      | Recommender System                                                                           | Hunter            |                                       |
+| 1              | 1                    | 4/16 | Introduction to Product management and Meetfresh                                             | Tara              | Class 01 Report 1 Due                 |
+| 2              | 2                    | 4/23 | Project ideation and brainstorming; need finding and design alternatives                     | Tara              | Class 02 Report 1 Due                 |
+| 3              | Technical discussion | 4/30 | Recommender System                                                                           | Hunter            |                                       |
 | 4              | 2                    |      | Project ideation and brainstorming; need finding and design alternatives                     | Tara              | Class 02 Report 2 Due                 |
 | 5              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara              | Class 03 Report 1 Due                 |
 | 6              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara, Hunter      | Class 03 Report 2 Due                 |

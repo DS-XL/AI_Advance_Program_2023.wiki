@@ -12,7 +12,7 @@ Welcome to the AI_Advance_Program_2023 wiki!
 | 6              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara, Hunter      | Class 03 Report 2 Due                 |
 | 7              | 4                    |      | Data collection and data exploration                                                         | Hunter            |                                       |
 | 8              | Stakeholder meeting  |      | Meet the owner and share the progress                                                        | Tara, Hunter, Liu | Discovery Report and Presentation Due |
-| 9              | 5                    |      | Modeling and iterations                                                                      | Hunter            | Class 04 Report 1 Due                 |
+| 9              | 5                    |      | Modeling and iterations                                                                      | Hunter            |                 |
 | 10             | 6                    |      | Model Evaluation                                                                             | Hunter            | Class 05 Code Due                     |
 | 11             | Technical topic      |      | A/B testing                                                                                  | Self study        | Class 06 Code Due                     |
 | 12             | 7                    |      | Final report                                                                                 | Hunter            | Final Report Due                      |

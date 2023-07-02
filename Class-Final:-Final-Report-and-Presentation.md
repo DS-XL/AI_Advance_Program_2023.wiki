@@ -27,7 +27,7 @@ The presentation will be evaluated based on below criteria:
 
 ## Code
 
-Please commit your code the this GitHub repo with a branch of your team number
+Please commit your code to this GitHub repo with a branch of your team number
 
 Evaluation criteria:
 1. Clear and clean. (10 points)

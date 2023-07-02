@@ -1,19 +1,30 @@
 Welcome to the AI_Advance_Program_2023 wiki!
 
-
-| Meeting number | Class number         | Date | Content                                                                                      | Speaker           | Notes                                 |
-| -------------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- | ----------------- | ------------------------------------- |
-| 0              | 0                    | 4/9  | Self introduction. Intro to agile. Sign up for groups and define roles and responsibilities. | Hunter            |                                       |
-| 1              | 1                    | 4/16 | Introduction to Product management and Meetfresh                                             | Tara              | Class 01 Report 1 Due                 |
-| 2              | 2                    | 4/23 | Project ideation and brainstorming; need finding and design alternatives                     | Tara              | Class 02 Report 1 Due                 |
-| 3              | Technical discussion | 4/30 | Recommender System                                                                           | Hunter            |                                       |
-| 4              | 2                    |      | Project ideation and brainstorming; need finding and design alternatives                     | Tara              | Class 02 Report 2 Due                 |
-| 5              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara              | Class 03 Report 1 Due                 |
-| 6              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara, Hunter      | Class 03 Report 2 Due                 |
-| 7              | 4                    |      | Data collection and data exploration                                                         | Hunter            |                                       |
-| 8              | Stakeholder meeting  |      | Meet the owner and share the progress                                                        | Tara, Hunter, Liu | Discovery Report and Presentation Due |
-| 9              | 5                    |      | Modeling and iterations                                                                      | Hunter            |                 |
-| 10             | 6                    |      | Model Evaluation                                                                             | Hunter            | Class 05 Code Due                     |
-| 11             | Technical topic      |      | A/B testing                                                                                  | Self study        | Class 06 Code Due                     |
-| 12             | 7                    |      | Final report                                                                                 | Hunter            | Final Report Due                      |
-| 13             | 7                    |      | Final presentation                                                                           | All Instructors   | Final Presentation Due                |
+| Meeting number | Class number         | Date | Content                                                                                      | Speaker                  | Notes                                 |
+| -------------- | -------------------- | ---- | -------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------------- |
+| 0              | 0                    | 4/9  | Self introduction. Intro to agile. Sign up for groups and define roles and responsibilities. | Hunter                   |                                       |
+| 1              | 1                    |      | Introduction to Product management and Meetfresh                                             | Tara                     | Class 01 Report 1 Due                 |
+| 2              | 2                    |      | Project ideation and brainstorming; need finding and design alternatives                     | Tara                     | Class 02 Report 1 Due                 |
+| 3              | Technical discussion |      | Recommender System                                                                           | Hunter                   |                                       |
+| 4              | 2                    |      | Project ideation and brainstorming; need finding and design alternatives                     | Tara                     | Class 02 Report 2 Due                 |
+| 5              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara                     | Class 03 Report 1 Due                 |
+| 6              | 3                    |      | Intro to brainstorming, low fidelity prototyping, and evaluation                             | Tara, Hunter             | Class 03 Report 2 Due                 |
+| 7              | 4                    |      | Data collection and data exploration                                                         | Hunter                   |                                       |
+| 8              | Stakeholder meeting  |      | Meet the owner and share the progress                                                        | Tara, Hunter, Liu        | Discovery Report and Presentation Due |
+| 9              | 5                    |      | Modeling and iterations                                                                      | Hunter                   |                                       |
+| 10             | 6                    |      | Model Evaluation                                                                             | Hunter                   | Class 05 Code Due                     |
+| 11             | Technical topic      |      | A/B testing                                                                                  | Self study               | Class 06 Code Due                     |
+| 12             | 7                    |      | Final report                                                                                 | Hunter                   | Final Report Due                      |
+| 13             | 7                    |      | Final presentation                                                                           | All Instructors          | Final Presentation Due                |
+| Second project |                      |      |                                                                                              |                          |                                       |
+| 0              | 0                    |      | Class preparation: form groups and meet the instructors                                      | Tara, Jack, Hunter, Sean |                                       |
+| 1              | 1                    |      | Stakeholder interview                                                                        | Jack, Hunter, Sean       |                                       |
+| 2              | 2                    |      | Need finding and Ideation                                                                    | Jack, Hunter, Sean       |                                       |
+| 3              | 3                    |      | User experience design review                                                                | Hunter, Sean             |                                       |
+| 4              | 4                    |      | User interview review and finalize UX                                                        | Jack, Hunter, Sean       | UX design report Due                  |
+| 6              | 5                    |      | Technical design                                                                             | Hunter, Sean             |                                       |
+| 7              | 6                    |      | Technical iteration                                                                          | Hunter                   |                                       |
+| 8              | 6                    |      | Technical iteration                                                                          | Sean                     |                                       |
+| 9              | 7                    |      | Solution evaluation                                                                          | Sean                     |                                       |
+| 10             | 8                    |      | Final report and solution                                                                    | Hunter                   | Final report due                      |
+| 11             | 9                    |      | Final presentation                                                                           | Tara, Jack, Hunter, Sean |

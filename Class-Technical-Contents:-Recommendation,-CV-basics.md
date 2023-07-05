@@ -1,6 +1,7 @@
 # Recommendation 
 
 [Class video](https://youtu.be/f1Bgglv7guI)
+
 [Materials](https://github.com/DS-XL/AI_Advance_Program_2023/blob/main/classTechnical/%5B2023-04-30%5D%20Recommendation%20Hunter.pptx)
 
 # Introduction to CV basics

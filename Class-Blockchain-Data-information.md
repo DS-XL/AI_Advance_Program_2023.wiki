@@ -2,9 +2,9 @@
 
 #### Exploratory data analysis:
 
-* What are the major cryptocurrencies? Choose 3 from the top 5-10 currencies.
+* What are the major cryptocurrencies? Choose 3 from the top currencies. (Such BTC, ETH, SOL, BNB, LTC, etc.) 
 
-* Explain the history of the top 3 cryptocurrencies. Plot their historic prices and make sense of their price courses.
+* Explain the history of the 3 cryptocurrencies. Plot their historic prices and make sense of their price courses.
 
 
 #### Projects:

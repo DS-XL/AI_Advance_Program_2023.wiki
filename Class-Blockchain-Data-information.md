@@ -2,18 +2,18 @@
 
 #### Exploratory data analysis:
 
-* What are the major cryptocurrencies? Choose 3 from the top currencies. (Such BTC, ETH, SOL, BNB, LTC, etc.) 
+* What are the major cryptocurrencies? Choose 3-5 from the top currencies. (Such BTC, ETH, SOL, BNB, LTC, etc.) 
 
-* Explain the history of the 3 cryptocurrencies. Plot their historic prices and make sense of their price courses.
+* Explain the history of these cryptocurrencies. Plot their historic prices and make sense of their price courses.
 
 
 #### Projects:
 
-* Pull the price information of the 3 cryptocurrencies. Are they correlated?
+* Pull the price information of these cryptocurrencies. Are they correlated?
 
 * Explore anomalies of each currency. 
 
-* Are there any anomalies when combining the 3 cryptocurrencies?
+* Are there any anomalies when combining these cryptocurrencies?
 
 * Is there any correlation between the anomalies of the currencies?
 

@@ -2,15 +2,15 @@
 
 #### Exploratory data analysis:
 
-What attributes does your data set have?
+* What attributes does your data set have?
 
-What are the major cryptocurrencies in this data? What are the top 3 currencies?
+* What are the major cryptocurrencies in this data? What are the top 3 currencies?
 
-What are the different “action types”? Explore their patterns (Deposit, withdraw, borrow, repay.)
+* What are the different “action types”? Explore their patterns (Deposit, withdraw, borrow, repay.)
 
-What are the normal patterns / sequences  of users’ actions?
+* What are the normal patterns / sequences  of users’ actions?
 
-Are users using the service similarly or quite different?
+* Are users using the service similarly or quite different?
 
 
 #### Business understanding:
